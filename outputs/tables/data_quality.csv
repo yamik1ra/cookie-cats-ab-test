@@ -1,0 +1,25 @@
+metric,value,notes
+total_rows,90189,Full raw dataset row count
+unique_users,90189,Distinct userid count
+duplicate_rows,0,Exact duplicate rows
+duplicate_userids,0,Duplicate userid count
+missing_values_total,0,Total NaN across all columns
+dtype_userid,int64,Column data type
+dtype_version,object,Column data type
+dtype_sum_gamerounds,int64,Column data type
+dtype_retention_1,bool,Column data type
+dtype_retention_7,bool,Column data type
+n_gate_30,44700,49.5626% of total
+n_gate_40,45489,50.4374% of total
+srm_chi2_stat,6.902405,Chi-square vs 50/50 split
+srm_p_value,0.008608,Significant SRM if p < 0.05
+zero_gamerounds_users,3994,Retained in clean dataset per rule
+negative_gamerounds_users,0,Invalid negative values
+min_gamerounds,0,Minimum sum_gamerounds
+max_gamerounds,49854,Maximum sum_gamerounds (extreme outlier)
+q1_gamerounds,5.0,25th percentile
+median_gamerounds,16.0,50th percentile
+q3_gamerounds,51.0,75th percentile
+p99_gamerounds,493.0,99th percentile
+iqr_outliers_count,10177,sum_gamerounds > 120.0
+extreme_outliers_gt_3000,1,sum_gamerounds > 3000
